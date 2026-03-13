@@ -1,0 +1,1212 @@
+
+<mujoco>
+    <worldbody>
+        <light pos="0 0 3" dir="0 0 -1" diffuse="0.8 0.8 0.8"/>
+        <geom name="floor" type="plane" size="2 2 0.1" rgba=".9 .9 .9 1"/>
+        <geom name="wall_n" type="box" size="0.5 0.02 0.025" pos="0 0.4 0.025" rgba="0.3 0.3 0.3 1"/>
+        <geom name="wall_s" type="box" size="0.5 0.02 0.025" pos="0 -0.4 0.025" rgba="0.3 0.3 0.3 1"/>
+        <geom name="wall_e" type="box" size="0.02 0.4 0.025" pos="0.5 0 0.025" rgba="0.3 0.3 0.3 1"/>
+        <geom name="wall_w" type="box" size="0.02 0.4 0.025" pos="-0.5 0 0.025" rgba="0.3 0.3 0.3 1"/>
+
+        
+        <body name="movable_block_0" pos="-0.1296 0.1502 0.0147" quat="0.5259 0.5202 -0.4754 -0.4762">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_1" pos="0.2878 0.2712 0.0148" quat="0.6195 0.0000 0.0000 0.7850">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_2" pos="0.3846 0.0979 0.0148" quat="0.7064 -0.7064 -0.0313 0.0313">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_3" pos="-0.3019 0.1877 0.0296" quat="0.7035 0.7020 -0.0767 0.0800">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_4" pos="-0.2877 -0.0110 0.0528" quat="-0.4593 0.6354 -0.5807 0.2194">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_5" pos="0.3214 0.0071 0.0824" quat="0.7061 -0.3582 0.6069 0.0700">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_6" pos="0.1639 -0.2845 0.0348" quat="0.9393 -0.0359 -0.3246 -0.1052">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_7" pos="0.3499 -0.0343 0.0935" quat="0.2802 -0.6539 0.2707 0.6486">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_8" pos="-0.1087 0.2641 0.0642" quat="-0.0001 -0.8969 -0.4423 0.0009">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_9" pos="0.0127 0.1720 0.0348" quat="0.3251 0.9205 0.2046 0.0716">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_10" pos="-0.3575 0.1497 0.0148" quat="0.9982 0.0000 -0.0002 -0.0600">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_11" pos="0.2828 0.1669 0.0247" quat="0.7048 0.7050 -0.0544 -0.0574">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_12" pos="-0.0154 0.3417 0.0248" quat="0.5261 -0.5261 0.4725 -0.4725">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_13" pos="-0.0113 0.1195 0.0148" quat="0.6095 -0.3586 0.6095 0.3586">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_14" pos="-0.2430 0.0798 0.0148" quat="0.5158 0.4834 0.5145 -0.4854">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_15" pos="-0.3323 0.2268 0.0148" quat="0.0750 0.7034 0.0738 -0.7030">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_16" pos="-0.2709 -0.1125 0.0420" quat="0.7583 0.4362 -0.0145 -0.4843">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_17" pos="-0.1522 -0.0748 0.0790" quat="0.2671 -0.0630 0.6604 -0.6990">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_18" pos="-0.3290 0.3099 0.0148" quat="0.7066 -0.7066 0.0270 -0.0270">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_19" pos="-0.3167 -0.1673 0.0318" quat="0.6068 -0.7000 0.2315 0.2970">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_20" pos="0.3361 0.3248 0.0639" quat="-0.6673 -0.2014 0.2139 0.6844">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_21" pos="0.4301 -0.1196 0.0147" quat="0.6986 -0.1090 0.6988 0.1079">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_22" pos="0.1265 -0.1993 0.0147" quat="-0.4118 0.5742 -0.4132 -0.5745">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_23" pos="0.2025 0.0329 0.0148" quat="0.6948 0.6945 -0.1318 -0.1322">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_24" pos="0.1700 0.1006 0.0636" quat="-0.0849 0.8519 0.4156 -0.3073">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_25" pos="0.2303 0.3526 0.0337" quat="0.5866 -0.3440 -0.3707 0.6326">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_26" pos="0.3891 0.2866 0.0148" quat="0.9853 0.0000 0.0000 0.1711">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_27" pos="-0.0067 -0.2894 0.0347" quat="0.1066 -0.0348 0.3148 -0.9425">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_28" pos="0.3846 -0.2639 0.0248" quat="1.0000 0.0005 -0.0001 0.0096">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_29" pos="0.0009 -0.0476 0.0713" quat="0.9506 0.2629 0.0831 -0.1425">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_30" pos="-0.3461 0.0973 0.0304" quat="0.6041 -0.7903 -0.0829 0.0607">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_31" pos="0.1415 0.0152 0.0172" quat="0.7044 -0.1977 0.6792 0.0584">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_32" pos="0.0365 -0.3539 0.0500" quat="0.4541 0.5419 -0.3738 -0.6004">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_33" pos="0.0894 0.2719 0.0248" quat="0.9981 -0.0000 0.0007 0.0615">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_34" pos="0.0446 0.3125 0.0148" quat="0.9975 0.0008 0.0002 -0.0706">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_35" pos="-0.0866 0.0726 0.0712" quat="-0.4183 0.8059 -0.2437 -0.3407">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_36" pos="-0.0141 0.2534 0.0704" quat="0.8137 0.0669 -0.5753 0.0492">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_37" pos="0.1059 -0.1485 0.0880" quat="0.6334 -0.6409 -0.0254 -0.4329">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_38" pos="0.1401 0.0677 0.0381" quat="0.9691 -0.1484 0.1969 0.0130">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_39" pos="-0.3992 -0.1555 0.0248" quat="0.6964 0.1252 0.6956 -0.1243">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_40" pos="0.1440 0.2972 0.0248" quat="0.9922 -0.0002 0.0001 0.1248">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_41" pos="-0.0533 -0.1824 0.0350" quat="0.9268 0.3751 -0.0110 -0.0160">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_42" pos="0.1604 -0.3388 0.0248" quat="0.9996 0.0005 -0.0002 -0.0267">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_43" pos="-0.2196 0.3034 0.0643" quat="0.7051 -0.7077 -0.0319 0.0306">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_44" pos="0.3405 0.1470 0.0545" quat="0.0006 -0.9809 0.1945 0.0054">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_45" pos="-0.1740 -0.0368 0.0645" quat="0.6173 0.6163 -0.3443 -0.3473">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_46" pos="0.0798 -0.2063 0.0349" quat="0.9324 -0.0085 0.3602 0.0295">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_47" pos="0.0888 -0.0160 0.0147" quat="0.6935 -0.6944 -0.1351 0.1362">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_48" pos="0.0619 0.0056 0.0544" quat="0.7130 -0.0651 -0.6982 -0.0022">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_49" pos="-0.2050 0.1291 0.0401" quat="0.4391 0.7775 -0.2350 0.3841">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_50" pos="-0.2831 0.3465 0.0148" quat="0.2686 -0.6541 0.2686 0.6541">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_51" pos="-0.3426 0.1805 0.0148" quat="1.0000 -0.0000 -0.0007 0.0095">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_52" pos="-0.1496 -0.0355 0.0246" quat="0.9920 0.0003 -0.0008 -0.1262">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_53" pos="0.4515 -0.0825 0.0544" quat="0.5346 -0.4540 0.5405 0.4647">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_54" pos="0.3054 -0.0597 0.0148" quat="0.6956 -0.6956 0.1272 -0.1270">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_55" pos="0.2260 -0.2686 0.0746" quat="0.6915 0.1504 0.6901 -0.1514">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_56" pos="0.1268 -0.0459 0.0404" quat="0.7705 0.1419 -0.5640 -0.2611">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_57" pos="0.0261 -0.1473 0.0743" quat="0.6901 0.1634 0.6856 -0.1641">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_58" pos="0.0144 -0.3295 0.0147" quat="0.6963 0.6983 0.1200 0.1146">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_59" pos="-0.0644 -0.2669 0.0348" quat="0.8921 0.4483 -0.0233 -0.0516">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_60" pos="-0.2030 -0.0793 0.0398" quat="0.7081 0.5721 0.2278 -0.3455">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_61" pos="0.0524 -0.0071 0.0147" quat="0.6926 0.6876 -0.1549 -0.1534">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_62" pos="-0.0426 0.0782 0.0418" quat="0.9863 0.1618 0.0091 0.0305">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_63" pos="-0.1493 0.0074 0.0274" quat="0.6096 0.7352 0.0896 -0.2826">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_64" pos="0.3118 0.0990 0.0743" quat="-0.0019 -0.9957 0.0926 0.0015">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_65" pos="-0.1134 -0.2431 0.0350" quat="0.9251 0.3784 -0.0116 -0.0300">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_66" pos="-0.4022 0.0850 0.0248" quat="0.9961 -0.0001 -0.0000 0.0877">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_67" pos="-0.2686 0.2468 0.0147" quat="0.6853 0.6923 -0.1588 -0.1607">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_68" pos="-0.3774 -0.2724 0.0248" quat="0.9981 0.0001 -0.0001 0.0613">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_69" pos="-0.1592 0.2406 0.0643" quat="0.8054 0.1762 0.2357 0.5146">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_70" pos="-0.0988 0.1013 0.0148" quat="0.9996 -0.0004 0.0003 -0.0293">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_71" pos="0.1343 0.3467 0.0247" quat="0.9932 0.0001 0.0003 0.1163">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_72" pos="-0.4272 -0.0809 0.0147" quat="0.6961 -0.1237 -0.6969 -0.1203">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_73" pos="-0.0490 0.0339 0.0247" quat="0.9990 0.0002 0.0006 0.0456">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_74" pos="0.1861 -0.0043 0.0339" quat="0.5222 0.1448 -0.2255 -0.8096">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_75" pos="-0.0952 0.0078 0.0631" quat="0.3382 -0.6794 -0.6428 0.1037">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_76" pos="-0.4456 -0.3427 0.0248" quat="-0.4908 -0.4908 -0.5091 -0.5091">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_77" pos="0.3226 -0.2706 0.0427" quat="0.6583 0.3268 -0.0756 0.6739">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_78" pos="-0.0874 0.1400 0.0640" quat="0.5759 0.0244 0.7052 -0.4128">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_79" pos="0.2286 -0.0251 0.0442" quat="-0.0090 -0.9786 0.2055 -0.0021">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_80" pos="0.3665 0.2396 0.0248" quat="0.6170 -0.6167 0.3457 -0.3456">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_81" pos="-0.4293 0.1582 0.0148" quat="0.7068 0.0194 -0.7068 0.0194">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_82" pos="0.1320 -0.2250 0.0630" quat="0.9685 -0.0253 -0.2281 -0.0963">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_83" pos="-0.1041 0.3110 0.0506" quat="0.2392 -0.6172 -0.3016 0.6862">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_84" pos="-0.2442 -0.1629 0.0413" quat="-0.1208 0.8582 0.3818 -0.3210">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_85" pos="-0.2356 0.0919 0.0633" quat="0.8315 0.2756 -0.4463 0.1829">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_86" pos="-0.4404 -0.1983 0.0148" quat="0.7055 0.0476 -0.7055 0.0476">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_87" pos="-0.4334 -0.0023 0.0148" quat="0.0000 -0.0337 -0.9994 0.0000">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_88" pos="0.1110 -0.2447 0.0148" quat="0.9896 0.0003 0.0013 0.1435">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_89" pos="0.0796 0.1200 0.0899" quat="0.5045 0.1189 -0.6325 -0.5755">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_90" pos="0.4328 0.1214 0.0248" quat="0.4891 0.5107 0.4891 -0.5107">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_91" pos="-0.1295 -0.3521 0.0248" quat="0.7056 -0.0452 -0.7057 -0.0453">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_92" pos="0.4390 -0.2242 0.0248" quat="0.7067 -0.0222 0.7068 0.0233">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_93" pos="0.1997 0.1595 0.0627" quat="0.9470 -0.1104 0.2998 0.0336">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_94" pos="-0.2436 -0.0374 0.0148" quat="0.7062 -0.0460 0.7050 0.0460">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_95" pos="-0.2965 0.1265 0.0744" quat="1.0000 -0.0041 -0.0005 0.0011">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_96" pos="0.3029 -0.0109 0.0147" quat="0.7046 0.7057 0.0524 0.0532">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_97" pos="-0.2383 0.2543 0.0718" quat="0.4989 -0.8197 0.1680 0.2256">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_98" pos="0.2166 0.0701 0.0846" quat="0.8987 0.3603 0.0974 0.2303">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_99" pos="-0.4272 -0.2878 0.0248" quat="0.9994 0.0000 -0.0001 0.0335">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_100" pos="-0.2767 -0.3209 0.0300" quat="0.1168 0.6082 -0.0915 0.7798">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_101" pos="0.3093 0.3320 0.0148" quat="0.1643 -0.1644 -0.6877 0.6877">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_102" pos="0.0733 0.3516 0.0478" quat="-0.1199 -0.6968 -0.6826 0.1846">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_103" pos="-0.2363 0.3514 0.0248" quat="-0.0005 -0.7406 0.6720 -0.0005">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_104" pos="-0.2360 -0.3526 0.0533" quat="0.4629 0.8495 -0.2230 0.1200">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_105" pos="0.0517 -0.2294 0.0761" quat="0.2309 -0.2792 -0.5315 -0.7657">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_106" pos="0.3784 -0.3142 0.0248" quat="1.0000 0.0004 0.0011 0.0000">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_107" pos="-0.3034 0.2351 0.0148" quat="0.9945 0.0004 -0.0005 0.1043">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_108" pos="0.2654 -0.0450 0.0419" quat="0.9489 0.2350 -0.1005 -0.1851">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_109" pos="-0.3784 0.2582 0.0350" quat="0.9178 -0.0099 -0.3963 -0.0222">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_110" pos="0.1530 0.0249 0.0665" quat="-0.3892 -0.3349 0.4942 -0.7016">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_111" pos="0.2238 -0.3588 0.0148" quat="0.7048 0.7048 -0.0567 -0.0567">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_112" pos="0.1945 0.2267 0.0744" quat="0.6987 0.1164 0.6969 -0.1117">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_113" pos="-0.0655 0.3262 0.0248" quat="0.7053 -0.7053 -0.0502 0.0506">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_114" pos="-0.3018 0.0639 0.0793" quat="0.9262 -0.0266 0.0959 0.3635">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_115" pos="-0.4528 -0.0623 0.0495" quat="0.5490 -0.0676 -0.8319 0.0442">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_116" pos="-0.2230 -0.2916 0.0148" quat="0.7067 0.0254 0.7067 -0.0254">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_117" pos="-0.1307 -0.1136 0.0643" quat="0.6259 -0.6260 0.3295 -0.3283">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_118" pos="-0.1561 0.1154 0.0801" quat="0.9554 0.0296 0.1309 -0.2629">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_119" pos="-0.3276 0.1453 0.0148" quat="0.9988 0.0000 -0.0002 -0.0495">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_120" pos="0.2615 0.0612 0.0148" quat="0.9986 0.0000 -0.0000 -0.0538">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_121" pos="-0.4245 0.2548 0.0148" quat="0.7070 0.0166 0.7068 -0.0166">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_122" pos="0.2454 0.0207 0.0538" quat="0.9904 -0.0383 -0.1320 0.0142">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_123" pos="0.3331 0.3104 0.0147" quat="0.9630 -0.0018 -0.0014 -0.2696">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_124" pos="-0.2577 0.0295 0.0334" quat="0.6025 0.6091 -0.3598 0.3695">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_125" pos="0.4279 -0.0824 0.0148" quat="-0.6908 -0.6907 0.1506 0.1520">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_126" pos="-0.3337 -0.0005 0.0246" quat="0.9986 -0.0002 -0.0012 -0.0532">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_127" pos="0.2477 -0.3185 0.0248" quat="0.9917 -0.0006 -0.0007 -0.1282">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_128" pos="0.3065 0.0917 0.0247" quat="0.9994 -0.0007 0.0009 -0.0353">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_129" pos="0.2045 0.1271 0.0148" quat="0.7795 0.0000 0.0000 0.6264">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_130" pos="0.0476 0.2762 0.0147" quat="0.9983 0.0022 -0.0001 0.0586">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_131" pos="0.2769 0.3473 0.0148" quat="0.3644 -0.6058 0.3649 0.6059">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_132" pos="0.0977 -0.1521 0.0247" quat="0.9974 -0.0001 -0.0004 -0.0723">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_133" pos="0.3953 -0.0613 0.0148" quat="0.6923 0.1456 0.6917 -0.1451">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_134" pos="-0.1323 0.3522 0.0247" quat="-0.9980 -0.0001 -0.0013 -0.0628">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_135" pos="0.2627 0.1144 0.1138" quat="0.7059 -0.7048 0.0527 -0.0465">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_136" pos="0.2932 0.1629 0.0744" quat="0.6904 0.1375 0.6969 -0.1372">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_137" pos="-0.0879 0.0696 0.0147" quat="0.7027 -0.7051 -0.0682 0.0661">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_138" pos="0.2975 -0.3455 0.0322" quat="0.8279 0.5591 -0.0262 -0.0371">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_139" pos="-0.2664 0.2273 0.0438" quat="-0.0233 0.3359 -0.9410 -0.0334">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_140" pos="-0.4450 -0.2356 0.0148" quat="-0.2225 -0.2225 -0.6712 -0.6712">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_141" pos="-0.1646 0.2973 0.0248" quat="0.9997 -0.0000 -0.0000 -0.0230">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_142" pos="-0.2636 0.1700 0.0589" quat="0.9384 -0.2699 -0.0496 -0.2102">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_143" pos="-0.0587 0.1018 0.0147" quat="0.9998 0.0027 0.0030 -0.0192">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_144" pos="0.3956 0.3427 0.0248" quat="0.2866 -0.2868 -0.6464 0.6464">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_145" pos="0.1338 -0.0958 0.0638" quat="0.6846 -0.6929 0.2176 -0.0624">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_146" pos="0.0524 -0.2955 0.0147" quat="0.6884 0.6878 0.1618 0.1637">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_147" pos="-0.1294 0.1718 0.0592" quat="0.6197 0.0054 0.6768 -0.3973">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_148" pos="0.2037 0.0755 0.0247" quat="0.9868 0.0000 0.0012 -0.1621">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_149" pos="0.0596 -0.0481 0.0534" quat="0.8949 -0.0459 0.4248 -0.1287">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_150" pos="-0.1841 0.0927 0.0148" quat="0.7062 -0.7060 -0.0378 0.0380">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_151" pos="-0.0834 0.2226 0.0745" quat="0.6270 0.3305 0.6244 -0.3283">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_152" pos="0.4380 0.2379 0.0248" quat="0.6407 -0.2993 0.6407 0.2993">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_153" pos="0.3538 -0.2105 0.0472" quat="0.9559 0.2301 0.1737 0.0555">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_154" pos="0.3067 0.0368 0.0247" quat="0.9974 0.0009 0.0002 0.0725">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_155" pos="0.4490 -0.0552 0.0147" quat="-0.7058 0.7042 -0.0561 0.0531">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_156" pos="0.5590 -0.1544 0.0248" quat="0.4751 0.5237 -0.4751 0.5237">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_157" pos="-0.1526 -0.2942 0.0655" quat="0.9115 0.3188 0.0707 -0.2500">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_158" pos="0.1156 -0.2807 0.0148" quat="0.2269 0.6698 -0.2275 0.6694">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_159" pos="-0.3505 -0.1152 0.0425" quat="0.8043 0.3103 0.3159 -0.3962">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_160" pos="0.1547 -0.1775 0.0543" quat="0.9921 -0.0006 0.0042 -0.1257">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_161" pos="-0.2423 -0.0797 0.0148" quat="-0.5351 0.5343 -0.4626 0.4628">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_162" pos="-0.2872 0.1334 0.0246" quat="0.9998 -0.0010 0.0003 -0.0186">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_163" pos="-0.0159 0.0166 0.0746" quat="0.9998 0.0008 0.0004 -0.0222">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_164" pos="0.3972 -0.1003 0.0147" quat="0.0029 -0.9048 0.4258 0.0006">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_165" pos="0.3949 0.1825 0.0293" quat="0.7815 0.0785 0.0639 0.6156">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_166" pos="0.2441 0.1768 0.0440" quat="0.5345 0.5357 0.4730 0.4512">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_167" pos="0.1717 -0.1155 0.0469" quat="0.9611 -0.2297 0.0311 -0.1503">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_168" pos="-0.1402 0.0545 0.0384" quat="0.7622 0.5958 -0.1940 0.1625">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_169" pos="-0.2017 0.0338 0.0742" quat="0.9995 0.0048 -0.0005 0.0318">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_170" pos="0.0826 -0.2645 0.0148" quat="0.6883 0.1652 -0.6868 0.1648">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_171" pos="-0.0454 -0.0687 0.0444" quat="0.7073 0.7047 0.0415 0.0369">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_172" pos="-0.3053 -0.1307 0.0147" quat="0.9948 -0.0003 -0.0012 0.1023">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_173" pos="-0.3409 -0.3404 0.0248" quat="0.9745 0.0000 -0.0000 0.2245">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_174" pos="0.3906 -0.2138 0.0148" quat="0.9954 0.0001 0.0018 0.0955">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_175" pos="-0.4644 0.2074 0.0148" quat="-0.4954 0.4954 -0.5046 0.5046">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_176" pos="0.0476 -0.2906 0.0543" quat="0.9852 -0.0012 -0.0034 0.1714">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_177" pos="0.2582 0.1190 0.0742" quat="0.9941 0.0006 0.0043 -0.1086">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_178" pos="-0.1807 -0.3221 0.0341" quat="0.9097 0.2696 -0.0912 -0.3024">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_179" pos="0.3832 0.1319 0.0148" quat="0.4823 -0.4823 -0.5171 0.5171">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_180" pos="-0.3850 0.0350 0.0248" quat="0.9992 -0.0001 0.0001 0.0393">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_181" pos="-0.0038 -0.2011 0.0744" quat="-0.0001 0.9951 -0.0982 0.0074">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_182" pos="-0.2106 -0.2378 0.0624" quat="0.9283 0.0033 -0.3670 -0.0604">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_183" pos="-0.3233 0.0566 0.0431" quat="0.9937 -0.0559 0.0794 0.0552">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_184" pos="-0.0098 -0.0825 0.0440" quat="0.3978 -0.5888 -0.4005 -0.5784">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_185" pos="-0.2950 0.2835 0.0148" quat="0.6624 0.6624 -0.2475 -0.2475">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_186" pos="-0.3171 -0.2715 0.0248" quat="0.9204 -0.0002 -0.0002 -0.3910">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_187" pos="-0.0192 -0.1217 0.0545" quat="-0.0031 -0.9820 0.1888 0.0003">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_188" pos="0.3040 0.2290 0.0248" quat="0.8776 0.0000 -0.0000 -0.4794">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_189" pos="-0.0195 -0.0956 0.0145" quat="-0.0521 -0.7044 -0.0491 0.7061">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_190" pos="0.0047 -0.2022 0.0247" quat="1.0000 -0.0001 -0.0023 0.0045">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_191" pos="0.4479 -0.0014 0.0248" quat="0.6855 0.0000 0.0000 0.7280">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_192" pos="0.2553 0.3143 0.0148" quat="0.0001 -0.7415 0.6710 0.0002">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_193" pos="0.1110 0.1164 0.0274" quat="0.9800 -0.0592 -0.0116 0.1895">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_194" pos="-0.3473 -0.0030 0.0643" quat="-0.3802 -0.5956 0.3800 -0.5970">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_195" pos="-0.0800 -0.1018 0.0641" quat="0.5313 0.2196 0.5881 -0.5688">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_196" pos="0.1193 0.1995 0.0422" quat="0.9035 -0.3113 -0.2245 -0.1905">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_197" pos="0.0955 0.1661 0.0717" quat="0.7334 0.5084 -0.0070 -0.4512">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_198" pos="0.1548 0.1413 0.0246" quat="0.8296 0.0001 0.0007 -0.5584">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_199" pos="0.0787 0.3153 0.0147" quat="-0.0011 -0.9916 0.1290 -0.0016">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_200" pos="-0.1235 -0.2948 0.0148" quat="0.7284 0.0009 0.0001 0.6852">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_201" pos="0.3450 0.1612 0.0147" quat="0.9992 0.0007 0.0019 -0.0394">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_202" pos="0.3084 -0.2194 0.0662" quat="-0.4565 -0.6862 0.4447 -0.3506">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_203" pos="-0.2029 -0.1877 0.0737" quat="0.9420 0.0320 -0.3272 -0.0676">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_204" pos="0.0377 0.2734 0.0543" quat="0.9964 0.0064 -0.0029 0.0839">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_205" pos="0.0484 0.1211 0.0447" quat="0.5715 -0.6147 -0.5020 -0.2084">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_206" pos="-0.0570 -0.1615 0.0856" quat="-0.1395 -0.0756 -0.8890 -0.4295">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_207" pos="0.0505 0.2091 0.0248" quat="0.9759 0.0001 0.0013 0.2180">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_208" pos="-0.0136 -0.1415 0.0147" quat="0.6714 -0.2210 0.6721 0.2205">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_209" pos="-0.3935 -0.0178 0.0248" quat="0.9995 -0.0002 -0.0002 -0.0309">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_210" pos="-0.3832 0.1977 0.0248" quat="0.9999 -0.0000 -0.0001 0.0163">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_211" pos="0.4517 -0.1632 0.0369" quat="0.9459 0.3191 0.0567 0.0182">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_212" pos="-0.1794 0.1891 0.0542" quat="0.9699 -0.0057 -0.0081 -0.2431">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_213" pos="-0.3398 -0.0507 0.0248" quat="0.9993 -0.0009 -0.0005 -0.0377">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_214" pos="-0.1989 -0.1263 0.0630" quat="0.9083 -0.1316 0.3912 -0.0686">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_215" pos="-0.0549 0.2713 0.0247" quat="0.9993 0.0023 0.0010 0.0378">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_216" pos="0.0624 -0.1076 0.0743" quat="0.9584 -0.0206 -0.0262 -0.2834">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_217" pos="-0.1056 0.2662 0.0246" quat="0.9996 0.0003 0.0003 0.0298">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_218" pos="-0.1603 -0.1831 0.0319" quat="0.3193 0.7038 0.0682 -0.6309">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_219" pos="-0.0510 -0.3391 0.0248" quat="0.9066 0.0002 0.0001 -0.4219">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_220" pos="-0.3956 -0.2029 0.0148" quat="0.7069 0.0128 -0.7071 0.0125">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_221" pos="-0.0565 -0.0651 0.0147" quat="0.9412 0.0003 0.0023 0.3378">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_222" pos="0.1597 -0.1487 0.0146" quat="0.9925 0.0013 0.0024 -0.1226">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_223" pos="-0.2334 0.1942 0.0295" quat="0.7581 0.6030 -0.1554 -0.1936">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_224" pos="-0.3305 0.2646 0.0148" quat="0.9980 0.0000 -0.0000 -0.0639">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_225" pos="-0.1987 -0.0214 0.0247" quat="0.9951 0.0005 0.0006 -0.0985">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_226" pos="0.1045 -0.1027 0.0246" quat="0.9972 -0.0010 0.0004 -0.0749">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_227" pos="0.3461 0.0646 0.0148" quat="-0.5062 0.5065 -0.4937 0.4934">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_228" pos="-0.3732 0.3171 0.0248" quat="0.9997 0.0000 -0.0000 -0.0249">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_229" pos="0.3249 0.1329 0.0148" quat="0.9926 0.0002 0.0016 -0.1218">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_230" pos="-0.0970 -0.0451 0.0548" quat="0.9226 0.0933 -0.3685 -0.0657">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_231" pos="-0.1468 -0.1168 0.0245" quat="0.9854 -0.0005 0.0009 -0.1704">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_232" pos="-0.3858 -0.2331 0.0148" quat="0.9981 0.0002 -0.0000 0.0611">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_233" pos="-0.0002 0.0482 0.0247" quat="0.9990 0.0003 0.0007 0.0443">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_234" pos="-0.4405 -0.1231 0.0248" quat="0.9842 0.0000 -0.0004 -0.1770">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_235" pos="0.3914 -0.1255 0.0652" quat="0.5976 -0.3008 -0.7378 0.0898">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_236" pos="0.3954 -0.0121 0.0359" quat="0.0052 -0.0547 0.9234 -0.3799">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_237" pos="0.2096 -0.3063 0.0148" quat="0.9919 0.0005 -0.0003 -0.1272">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_238" pos="-0.2209 0.3007 0.0246" quat="1.0000 -0.0011 -0.0002 0.0050">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_239" pos="0.0399 -0.1466 0.0246" quat="0.9983 -0.0009 -0.0013 0.0577">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_240" pos="-0.3511 -0.1677 0.0147" quat="0.9934 0.0004 -0.0009 0.1144">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_241" pos="0.2267 -0.1440 0.0641" quat="0.9139 -0.3913 0.0658 -0.0858">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_242" pos="-0.2843 0.0805 0.0247" quat="0.9988 -0.0007 0.0005 0.0484">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_243" pos="0.3299 -0.1873 0.0147" quat="0.6352 0.3071 0.6368 -0.3109">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_244" pos="-0.3989 0.1532 0.0148" quat="0.9996 0.0000 0.0000 0.0270">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_245" pos="-0.1104 0.0103 0.0146" quat="0.9668 -0.0012 -0.0010 -0.2554">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_246" pos="0.3556 -0.0332 0.0638" quat="0.7055 -0.0813 0.6986 0.0878">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_247" pos="0.2341 0.1653 0.0147" quat="0.0044 0.0407 -0.9992 0.0037">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_248" pos="-0.1034 -0.1559 0.0248" quat="0.9969 0.0005 0.0002 -0.0783">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_249" pos="-0.0655 0.2118 0.0247" quat="0.6928 0.1454 0.6915 -0.1443">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_250" pos="-0.2560 -0.2246 0.0247" quat="0.7049 -0.0506 -0.7056 -0.0526">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_251" pos="0.2340 -0.0990 0.0247" quat="0.7044 0.7054 -0.0551 -0.0561">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_252" pos="0.2053 -0.1807 0.0349" quat="0.9104 -0.3938 0.0515 -0.1159">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_253" pos="-0.1393 0.1082 0.0247" quat="0.9976 -0.0020 0.0015 -0.0688">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_254" pos="-0.2835 -0.1649 0.0147" quat="0.9997 -0.0004 -0.0004 0.0254">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_255" pos="0.1850 -0.0629 0.0248" quat="0.9875 -0.0009 0.0006 -0.1578">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_256" pos="0.1898 0.3349 0.0626" quat="0.6438 -0.7157 0.1555 0.2215">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_257" pos="0.3988 -0.1715 0.0247" quat="0.9952 0.0002 0.0016 0.0979">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_258" pos="0.2622 0.0094 0.0146" quat="0.9931 -0.0015 -0.0025 -0.1170">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_259" pos="0.2623 -0.1999 0.0349" quat="0.9193 -0.0470 -0.3722 -0.1192">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_260" pos="-0.1740 0.1854 0.0147" quat="0.7051 -0.0245 -0.7084 -0.0210">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_261" pos="0.1058 0.0231 0.0148" quat="0.9803 -0.0013 0.0007 0.1977">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_262" pos="-0.1995 0.0487 0.0246" quat="0.9999 0.0017 -0.0001 0.0100">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_263" pos="-0.2858 -0.0527 0.0248" quat="0.9986 -0.0005 -0.0000 0.0527">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_264" pos="-0.0355 -0.2270 0.0147" quat="0.7057 -0.0088 -0.7084 -0.0089">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_265" pos="0.0764 0.0620 0.0248" quat="0.6987 0.6981 0.1109 0.1108">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_266" pos="0.3397 -0.0826 0.0248" quat="0.9811 0.0000 0.0002 -0.1933">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_267" pos="-0.2475 0.1249 0.0147" quat="0.9998 0.0009 0.0005 -0.0183">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_268" pos="-0.0860 0.1363 0.0147" quat="0.9998 -0.0019 0.0013 -0.0202">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_269" pos="-0.3459 -0.2083 0.0148" quat="0.7066 -0.0269 -0.7066 -0.0269">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_270" pos="0.1844 -0.2379 0.0247" quat="0.7030 -0.0781 -0.7023 -0.0802">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_271" pos="0.0032 -0.0100 0.0246" quat="0.9972 0.0007 0.0004 0.0752">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_272" pos="-0.2855 -0.0109 0.0147" quat="1.0000 0.0015 0.0008 -0.0056">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_273" pos="0.3152 -0.3059 0.0148" quat="0.9989 0.0018 0.0004 -0.0463">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_274" pos="0.1168 -0.0047 0.0148" quat="0.6934 0.6931 0.1390 0.1394">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_275" pos="0.1862 0.3149 0.0147" quat="0.6588 -0.2533 0.6618 0.2528">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_276" pos="-0.0460 -0.0174 0.0246" quat="0.9972 0.0003 0.0008 0.0753">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_277" pos="-0.0946 -0.3136 0.0148" quat="0.6955 0.6962 -0.1256 -0.1261">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_278" pos="0.4505 0.0612 0.0248" quat="0.7049 -0.0558 0.7049 0.0558">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_279" pos="-0.1005 -0.1972 0.0148" quat="0.9979 0.0006 -0.0001 -0.0654">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_280" pos="0.3342 -0.1445 0.0543" quat="-0.0073 -0.0535 0.9985 -0.0023">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_281" pos="0.2454 -0.2545 0.0247" quat="0.9963 0.0003 -0.0005 -0.0865">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_282" pos="-0.2033 0.2486 0.0341" quat="0.8793 -0.0141 -0.4753 -0.0274">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_283" pos="0.3925 0.0330 0.0148" quat="0.7008 -0.7016 -0.0924 0.0902">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_284" pos="0.2683 -0.1522 0.0643" quat="0.6985 -0.6981 0.1108 -0.1120">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_285" pos="0.2405 0.2726 0.0248" quat="0.9988 -0.0002 0.0002 0.0498">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_286" pos="-0.0364 0.1589 0.0248" quat="0.9762 0.0006 0.0008 0.2168">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_287" pos="0.2374 0.2209 0.0247" quat="0.9990 -0.0000 -0.0011 0.0456">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_288" pos="0.2261 -0.0350 0.0147" quat="0.9777 -0.0028 -0.0002 -0.2100">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_289" pos="-0.3047 -0.2127 0.0248" quat="0.9974 -0.0002 -0.0005 -0.0717">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_290" pos="0.3218 -0.1420 0.0147" quat="0.9855 -0.0012 0.0013 -0.1698">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_291" pos="0.2548 0.1197 0.0246" quat="0.9924 0.0001 0.0014 -0.1230">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_292" pos="-0.1638 -0.2487 0.0246" quat="0.9996 0.0001 0.0002 -0.0293">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_293" pos="0.2942 -0.2437 0.0147" quat="0.9626 0.0006 0.0014 0.2710">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_294" pos="0.0402 -0.2453 0.0148" quat="0.6637 0.2439 -0.6637 0.2439">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_295" pos="-0.3416 0.0422 0.0146" quat="0.9937 -0.0035 0.0052 -0.1123">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_296" pos="0.3442 -0.0163 0.0246" quat="0.7042 -0.0497 0.7061 0.0552">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_297" pos="0.2767 -0.1517 0.0247" quat="0.9918 0.0002 -0.0008 -0.1276">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_298" pos="0.1670 0.2484 0.0247" quat="0.9984 0.0002 0.0009 0.0573">
+            <freejoint/>
+            <geom type="box" size="0.025 0.025 0.025" rgba="0.6 0.7 0.8 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>
+        <body name="movable_block_299" pos="0.0228 0.0956 0.0146" quat="0.9242 0.0018 0.0021 0.3818">
+            <freejoint/>
+            <geom type="box" size="0.015 0.015 0.015" rgba="0.4 0.5 0.6 1" friction="1.5 0.05 0.01" mass="0.2"/>
+        </body>    </worldbody>
+</mujoco>
